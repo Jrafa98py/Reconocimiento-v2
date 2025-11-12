@@ -1,0 +1,25 @@
+# Ignorar entornos virtuales
+proyec_rec/
+venv/
+env/
+
+# Archivos de sistema
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos grandes o temporales
+*.dll
+*.so
+*.lib
+*.pyd
+*.exe
+*.zip
+*.tar
+*.gz
+*.whl
+
+# Archivos del IDE
+.vscode/
+.idea/
